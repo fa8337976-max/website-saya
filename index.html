@@ -1,50 +1,93 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Saya</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kejutan ❤️</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f0f2f5;
-            text-align: center;
-            padding: 50px 20px;
-        }
+<style>
+body {
+  background: #ffe6ee;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px 15px;
+}
 
-        .kartu {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            max-width: 400px;
-            margin: auto;
-            box-shadow: 0 4px 10px #ccc;
-        }
+.kotak {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 5px 20px #e8b9c8;
+}
 
-        h1 {
-            color: #1877f2;
-        }
+h1 { color: #e84375; }
 
-        button {
-            background: #1877f2;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            border-radius: 8px;
-        }
-    </style>
+button {
+  padding: 13px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  margin: 8px;
+  cursor: pointer;
+}
+
+.iya {
+  background: #e84375;
+  color: white;
+}
+
+.tidak {
+  background: #ddd;
+  color: #333;
+}
+
+#kejutan {
+  display: none;
+  margin-top: 25px;
+  animation: muncul 1s ease;
+}
+
+#kejutan img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+@keyframes muncul {
+  from { opacity: 0; transform: scale(0.7); }
+  to { opacity: 1; transform: scale(1); }
+}
+</style>
 </head>
 
 <body>
 
-    <div class="kartu">
-        <h1>Selamat Datang!</h1>
-        <p>kamu ingin lihat sesuatu yang mengejutkan tidak?</p>
-        <button onclick="alert('Halo! Selamat datang di website saya!')">
-            iyaaa
-        </button>
-    </div>
+<div class="kotak">
+  <h1>Hai Kamu! ❤️</h1>
+  <p>Ada sesuatu untukmu...</p>
+  <h3>Mau lihat kejutannya?</h3>
+
+  <button class="iya" onclick="buka()">IYA ❤️</button>
+  <button class="tidak" onclick="tolak()">TIDAK</button>
+
+  <div id="kejutan">
+    <h2>Ini dia kejutannya! ❤️</h2>
+    <img src="foto.jpg" alt="Foto kejutan">
+    <p>Terima kasih sudah membuka kejutan ini!</p>
+  </div>
+</div>
+
+<script>
+function buka() {
+  document.getElementById("kejutan").style.display = "block";
+}
+
+function tolak() {
+  alert("Yakin tidak mau melihatnya? 😊");
+}
+</script>
 
 </body>
 </html>
